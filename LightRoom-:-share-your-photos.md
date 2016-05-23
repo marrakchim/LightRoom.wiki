@@ -1,5 +1,4 @@
-Welcome to the LightRoom wiki!
+![Screenshot](https://scontent-cdg2-1.xx.fbcdn.net/v/t35.0-12/13210915_10209715041100741_1001361203_o.png?oh=db9058075556b4b9ac905cf02b8c4fe9&oe=57450CBE)
 
-This website’s purpose is to allow people to share their favorite photos with their friends.
-As a new user, you would first have to create an account or just log in if you already have one. 
-After filling out the registration form, you have access to your profile and you can post any picture you want and maybe later create an album with your photos or your friends' photos. Indeed, you can search for friends and follow them if you wish to, then their photos would appear on your Home page and you could use them in your albums.
+
+Share your photos !
